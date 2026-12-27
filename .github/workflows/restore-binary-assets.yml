@@ -1,0 +1,42 @@
+name: Restore binary assets
+
+# The GitHub connector can only commit text, so binary site assets are stored
+# base64-encoded in .b64/. This workflow decodes them into place and commits
+# the restored files when they are missing or differ.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Decode base64 assets
+        run: |
+          changed=0
+          while IFS= read -r -d '' b; do
+            rel="${b#.b64/}"
+            out="${rel%.b64}"
+            mkdir -p "$(dirname "$out")"
+            base64 -d "$b" > /tmp/decoded
+            if ! cmp -s /tmp/decoded "$out"; then
+              cp /tmp/decoded "$out"
+              echo "restored $out"
+              changed=1
+            fi
+          done < <(find .b64 -type f -name '*.b64' -print0)
+          echo "changed=$changed" >> "$GITHUB_ENV"
+      - name: Commit restored assets
+        if: env.changed == '1'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Restore binary site assets from .b64"
+          git push

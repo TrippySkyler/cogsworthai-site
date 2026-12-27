@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Cogsworth Personality Architecture: frozen ROM cartridge, write-once memory, emergent attachment, earned traits, and local-only Qualcomm + Arduino hardware."
+    />
+    <meta name="theme-color" content="#0b0c0e" />
+    <meta property="og:title" content="Cogsworth AI" />
+    <meta property="og:image" content="/og.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>Cogsworth Personality Architecture</title>
+    <script type="module" crossorigin src="/assets/architecture-oZDEYJig.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/styles-By_1f75w.js">
+    <link rel="stylesheet" crossorigin href="/assets/styles-9jcjtvc8.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="/">
+          <img src="/favicon.svg" alt="" width="36" height="36" />
+          <span class="brand-name">
+            <strong>Cogsworth AI</strong>
+            <span>cogsworthai.com</span>
+          </span>
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          data-nav-toggle
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Open menu"
+        >
+          <span></span>
+        </button>
+        <nav class="nav" id="site-nav" data-nav aria-label="Primary">
+          <a href="/#architecture">Architecture</a>
+          <a href="/#for-whom">For whom</a>
+          <a href="/#hardware">Hardware</a>
+          <a href="/#engineering">Engineering</a>
+          <a class="nav-cta" href="/#contact">Inquire</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="doc-hero">
+        <div class="wrap">
+          <p class="eyebrow">Design specification · local companion robotics</p>
+          <h1>Cogsworth Personality Architecture</h1>
+          <p class="lede">
+            Interactive companion · offline edge AI. A readable summary of the two-page design
+            document. Download the original PDF if you want the source plates.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="/cogsworth-personality-architecture.pdf">Download the PDF</a>
+            <a class="btn btn-ghost" href="/">Back to Cogsworth AI</a>
+          </div>
+        </div>
+      </section>
+
+      <div class="wrap doc-layout">
+        <nav class="doc-toc" aria-label="On this page">
+          <strong>Contents</strong>
+          <ol>
+            <li><a href="#thesis">Thesis</a></li>
+            <li><a href="#frozen-core">Frozen core</a></li>
+            <li><a href="#memory">Write-once memory</a></li>
+            <li><a href="#attachment">Attachment</a></li>
+            <li><a href="#traits">Traits</a></li>
+            <li><a href="#expression">Physical expression</a></li>
+            <li><a href="#users">Target users</a></li>
+            <li><a href="#system">System architecture</a></li>
+            <li><a href="#offline">Offline loop</a></li>
+          </ol>
+        </nav>
+
+        <article class="doc-body">
+          <p class="quote">The product is not the bear — it’s the relationship timeline.</p>
+          <p>
+            Each bear is unique because of its owner’s decisions and the experiences they share. Two
+            bears that leave with the same frozen core become different companions as care, neglect,
+            hours together, and new experiences accumulate.
+          </p>
+
+          <section id="thesis">
+            <h2>Relationship timeline</h2>
+            <ol>
+              <li>Two bears can start from the same frozen cartridge.</li>
+              <li>Hours together and new experiences append to the log.</li>
+              <li>Consistent, absent, or inconsistent attention shapes attachment.</li>
+              <li>Thresholds unlock traits. Nothing is chosen from a menu.</li>
+              <li>Servo eyes and facial mechanisms show who this bear became.</li>
+            </ol>
+          </section>
+
+          <section id="frozen-core">
+            <h2>01 · Frozen Core</h2>
+            <p>
+              The base model weights — Whisper STT (Small and Medium), the Qwen 3-4B Instruct LLM,
+              and Piper TTS, including character voices such as HAL and a British accent — are etched
+              into ROM on a swappable cartridge and never change.
+            </p>
+            <p>
+              A new base personality comes from swapping cartridges, not from software updates. What
+              the bear becomes after that is written by the relationship, not by a patch.
+            </p>
+          </section>
+
+          <section id="memory">
+            <h2>02 · Write-Once Memory Log</h2>
+            <p>
+              Every interaction appends to a permanent log. Nothing overwrites. Personality weights
+              drift based on what gets reinforced over time, so the history of the relationship
+              remains intact.
+            </p>
+            <p>
+              A turn opens on the wake word “Mr. Cogsworth.” An ambient talk filter keeps nearby
+              conversation that is not addressed to the bear from being logged as dialogue with it.
+            </p>
+          </section>
+
+          <section id="attachment">
+            <h2>03 · Emergent Attachment Styles</h2>
+            <p>
+              Attachment styles are not selectable. They emerge from care patterns. Two bears raised
+              differently genuinely diverge.
+            </p>
+            <ul>
+              <li><strong>Secure</strong> — consistent attention</li>
+              <li><strong>Avoidant</strong> — neglect</li>
+              <li><strong>Anxious</strong> — inconsistent engagement</li>
+            </ul>
+          </section>
+
+          <section id="traits">
+            <h2>04 · Unlockable Traits</h2>
+            <p>
+              About 20 personality types are gated by accumulated experience thresholds. They are
+              never a menu, and they cannot be picked at setup.
+            </p>
+            <p>
+              Unlock conditions can be physical: hours together, new experiences shared, and
+              environmental, IMU, or vision milestones. The owner’s decisions decide which traits
+              appear.
+            </p>
+          </section>
+
+          <section id="expression">
+            <h2>05 · Physical Expression</h2>
+            <p>
+              Servo eye positions and facial mechanisms render the accumulated personality on the
+              bear’s face. No brow rendering. Gaze, lids, blinks, and the rest of the facial
+              mechanism carry the attachment style and unlocked traits outward.
+            </p>
+            <p>
+              The built mechanism is Will Cogley’s open-source ε3.2 6-servo print-in-place eye pair:
+              base 145.40 × 95.00 × 15.89 mm, eyeballs Ø32.0 mm, interpupillary distance 74.6 mm,
+              mounted on four Ø4.5 mm bosses at 47 × 57.2 mm.
+            </p>
+            <p>
+              20 mm eyeball variants cover glass-blank iris recesses, grizzly and flat-back
+              cabochons, acrylic half-domes, and doll-eye sockets. Camera-eyeball designs seat a
+              small sensor so it looks out through the pupil, including a solid-core 20 mm
+              camera-mount eyeball and Will Cogley’s ε4.0 camera eye with a pupil through-hole.
+            </p>
+            <p>
+              Eye-mechanism references also include the Pixar-style 7 cm eyes from the Bruton /
+              XRobots STLs, alongside James Bruton’s animatronic face CAD filed with the project.
+            </p>
+          </section>
+
+          <section id="users">
+            <h2>06 · Target Users</h2>
+            <p>
+              A wide range of people who want a companion that stays with them, offline, and becomes
+              specific to them.
+            </p>
+            <ul>
+              <li>Truckers on long routes, with hours of shared road time.</li>
+              <li>Isolated people in remote areas.</li>
+              <li>Hospice patients, where presence matters more than novelty.</li>
+              <li>People suffering from loneliness.</li>
+              <li>Anyone wanting a companion. The timeline is the product.</li>
+            </ul>
+          </section>
+
+          <section id="system">
+            <h2>07 · Hardware Direction &amp; System Architecture</h2>
+            <p>
+              Cogsworth is an edge AI companion built around Qualcomm boards (RB5 and similar, with
+              the Arduino Ventuno Q QCS8275 as the main computer, and a SECO SMARC IQ8 path) and
+              Arduino boards (Giga, Nano for 6× PWM servos, ESP32, and UNO Q) for the sensor and
+              actuator layer. The pipeline is fully offline and local-only.
+            </p>
+            <h3>Compute &amp; OS</h3>
+            <p>
+              Arduino Ventuno Q — Qualcomm Dragonwing QCS8275 + STM32, Adreno 623 GPU, about 16 GB
+              RAM, hostname cogsworth, running Ubuntu 24.04. Needs at least 9 V over USB-C or the
+              barrel jack. Onboard eMMC is kept as the stock boot device; the 500 GB Kingston NVMe is
+              storage for /home, models, Whisper, Piper voices, and project files. An earlier
+              migration request also asked for an NVMe root image with the eMMC kept as a fallback
+              clone. Software directions also include Debian beta with ROS 2 and Arduino App Lab
+              0.13. Product direction also includes Qualcomm RB5-class boards.
+            </p>
+            <h3>Local AI stack</h3>
+            <p>
+              Existing bear-brain stack on the Ventuno Q: local Ollama (small models such as
+              gemma2:2b), Whisper STT, Piper TTS (en_US-lessac-medium), YOLOv8n, energy-based VAD,
+              Python threads and queues for mic, STT, LLM, TTS, and servos. The personality core
+              specifies Whisper Small and Medium, Qwen 3-4B Instruct, and Piper character voices
+              (HAL, British accent) frozen on the cartridge. A later discussion considered distilling
+              a 3–8B local character model for Cogsworth; the frozen-core design keeps base weights
+              unchanged and puts change in the log.
+            </p>
+            <h3>Audio</h3>
+            <p>
+              Passive 100 mm circular sensor PCB for the Ventuno Q. Rev D: 2-layer, six INMP441 I2S
+              MEMS mics, 6 mounting holes; MIC5 and MIC6 share DAT4 as a stereo pair. Rev F: 4-layer,
+              six TDK ICS-52000 TDM MEMS mics on one shared data line, WS→WSO daisy chain, for
+              time-aligned GCC-PHAT direction of arrival. The Ventuno Q exposes one I2S bus with two
+              data slots, which is why six independent INMP441s do not fit and the TDM revision
+              exists. ICS-52000 was listed obsolete / NRND. The black-bear head also places one I2S
+              MEMS mic in each ear cavity. Wake word “Mr. Cogsworth” and the ambient talk filter sit
+              in front of transcription.
+            </p>
+            <h3>Vision</h3>
+            <p>
+              Arducam 8 MP IMX219 autofocus, 22-pin MIPI CSI, removable at the center of the round
+              array on a 22-pin CSI-2 FFC, slot 19 mm below center. The 25 × 24 mm IMX219 board does
+              not fit inside the Ø32 mm eyeball; one studied placement is fixed in the ~42.6 mm
+              bridge gap between the eyes, with detection driving gaze. Pupil-camera work uses a
+              small sensor looking out through the pupil: the solid-core camera eyeball bay is sized
+              for an 8.80 × 8.80 × 3.30 mm sensor PCB (XIAO ESP32S3 Sense OV2640/OV3660 or Arducam
+              IMX219 Spy/Mini). Cogley’s camera eye uses an OV5647 flex camera. The architecture also
+              places an IMX577 camera in the eyeball pupil. Vision tasks named for the companion:
+              YOLO mood, gesture, and object detection. Grove Vision AI V2 was evaluated for on-board
+              YOLO, but it supports OV5647, not the IMX219.
+            </p>
+            <h3>Actuation &amp; sensors</h3>
+            <p>
+              ε3.2 six eye servos, plus head servos for ears, jaw, and neck. bear-brain drives 6
+              servos through a PCA9685 at 50 Hz (eye pan, eye tilt, left lid, right lid, jaw, head
+              turn). Shopping and bring-up notes also point at a PCA9685 for the six eye servos,
+              powered from a dedicated 5 V rail rather than the board’s 5 V pin. Actuator path also
+              includes the KS0550 servo shield and an Arduino Nano for 6× PWM servos. Motion sensing:
+              BNO055 / Modulino IMUs. The Ventuno Q Qwiic connector is the 3.3 V I2C port for
+              Modulino nodes. A PCA9685 servo header was planned onto the Qwiic / STEMMA QT bus;
+              Grove was discussed as a connector family, and one servo board in hand had six 0.1-inch
+              pins rather than a Grove jack.
+            </p>
+            <h3>Power &amp; PCBs</h3>
+            <p>
+              Custom boards on file are round: the 100 mm Cogsworth audio/camera array and a 68 mm
+              round UNO R3 stack. Custom round/hex biomorphic PCBs are part of the board direction.
+              Power buffer: a 3×18650 power buffer PCB with trickle charge, ideal diode, and BMS. A
+              separate 5-cell 18650 battery-base drawing exists and is not that 3-cell buffer. Board
+              power inputs on the Ventuno Q are USB-C and the barrel jack. Ethernet port power is
+              included in the power direction. Head planning called for a dedicated 5 V servo rail of
+              at least 5 A, with 6–8 A headroom, because the neck servo can stall near 2.5 A.
+            </p>
+            <h3>Mechanical</h3>
+            <p>
+              Two-part split 3D-printed hyper-realistic American black bear head, coronal split at
+              y = 52, joined with M3 brass heat-set inserts and 8× M3 × 8 screws. The ε3.2 sits in
+              the front half; the Ventuno Q and its 185 × 125 mm plate stay off-head, with cabling
+              through the neck. Swappable ear inserts, one shared ear servo, mouth speaker, jaw, and
+              neck mount. Mounting plates are 185 × 125 mm, including a 30 mm corner stack spacing,
+              prepared for SendCutSend laser cutting; aluminum and carbon fiber were discussed as
+              SendCutSend materials. Rubber feet / spacers for vibration isolation: an Adafruit
+              plastic mounting plate with rubber feet (PID 275) was in a cart noted for servo
+              isolation.
+            </p>
+          </section>
+
+          <section id="offline">
+            <h2>Offline loop</h2>
+            <p>
+              Microphones and camera → wake word and ambient talk filter → Whisper → Qwen on the
+              frozen cartridge → Piper, while the same turn is appended to the write-once log.
+              Attachment and trait state then set eye and facial servo poses. No cloud step is
+              required for the companion loop.
+            </p>
+            <p>
+              The cartridge fixes how the bear hears, thinks, and sounds. The log, the care pattern,
+              and the unlocked traits fix who it becomes. The eyes show that history. The product is
+              the relationship timeline.
+            </p>
+            <p>
+              Fully offline. Nothing in this loop leaves the bear.
+            </p>
+          </section>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p>Cogsworth Personality Architecture · Fully offline · local-only pipeline</p>
+        <p>
+          <a href="/cogsworth-personality-architecture.pdf">Download PDF</a>
+          ·
+          <a href="mailto:Barrett.Craig@cogsworthai.com">Barrett.Craig@cogsworthai.com</a>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
