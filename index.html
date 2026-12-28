@@ -27,7 +27,7 @@
       .companion-card figcaption{font-family:var(--font-display);color:var(--ink);font-size:1.2rem;font-weight:600;letter-spacing:-.01em;margin-top:2px;text-align:center}
       @media (width<=1100px){.companion-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.companions{padding:36px 0 4px}}@media (width<=640px){.companion-grid{grid-template-columns:1fr 1fr}}
 
-      .hero-seq{position:relative;margin:8px 0 36px;border:1px solid var(--line);border-radius:var(--radius);background:var(--bg-elev);min-height:280px;display:grid;place-items:center;padding:28px 24px 52px;overflow:hidden}
+      .hero-seq{position:relative;margin:8px 0 36px;border:1px solid var(--line);border-radius:var(--radius);background:var(--bg-elev);min-height:280px;display:grid;place-items:center;padding:28px 24px;overflow:hidden}
       .hero-seq-stage{position:relative;width:min(100%,760px);min-height:210px;display:grid;place-items:center}
       .hero-seq-mission,.hero-seq-final,.hero-seq-frames{grid-area:1/1;width:100%;display:flex;align-items:center;justify-content:center;opacity:0;visibility:hidden;transition:opacity .28s ease}
       .hero-seq-mission{font-family:var(--font-display);font-weight:600;letter-spacing:-.02em;color:var(--ink);font-size:clamp(1.6rem,3.4vw,2.6rem);line-height:1.15;text-align:center;margin:0;max-width:18ch}
@@ -40,9 +40,7 @@
       .hero-seq[data-phase="flash"] .hero-seq-frames,
       .hero-seq[data-phase="settled"] .hero-seq-final{opacity:1;visibility:visible}
       .hero-seq[data-phase="flash"] .hero-seq-frame.is-on{opacity:1}
-      .hero-seq-replay{position:absolute;right:16px;bottom:12px;background:transparent;border:1px solid var(--line-strong);color:var(--muted);border-radius:999px;font-family:var(--font-mono);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;padding:6px 12px;cursor:pointer}
-      .hero-seq-replay:hover{border-color:var(--amber);color:var(--amber-soft)}
-      @media (width<=760px){.hero-seq{min-height:320px;padding:22px 16px 52px}.hero-seq-final{flex-direction:column;text-align:center}.hero-seq-line{max-width:16ch}}
+      @media (width<=760px){.hero-seq{min-height:320px;padding:22px 16px}.hero-seq-final{flex-direction:column;text-align:center}.hero-seq-line{max-width:16ch}}
       @media (prefers-reduced-motion:reduce){.hero-seq-mission,.hero-seq-final,.hero-seq-frames,.hero-seq-frame{transition:none}}
 
       .poc-banner{border-bottom:1px solid var(--line);background:#161310;color:var(--amber-soft)}
@@ -168,7 +166,6 @@
               <p class="hero-seq-line">Finally, it’s within reach.</p>
             </div>
           </div>
-          <button class="hero-seq-replay" type="button" data-hero-replay>Replay</button>
         </div>
       </div>
       </section>
@@ -1282,7 +1279,6 @@
       (function () {
         var root = document.querySelector("[data-hero-seq]");
         if (!root) return;
-        var replay = root.querySelector("[data-hero-replay]");
         var frames = Array.prototype.slice.call(root.querySelectorAll(".hero-seq-frame"));
         var timers = [];
         var reduce = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -1313,11 +1309,15 @@
             t += beat[1];
           });
           timers.push(setTimeout(settle, t + 80));
+          timers.push(setTimeout(play, t + 80 + 3800));
         }
-        if (replay) replay.addEventListener("click", play);
         if (reduce.matches) settle();
         else play();
-        if (reduce.addEventListener) reduce.addEventListener("change", function () { if (reduce.matches) { clearTimers(); settle(); } });
+        if (reduce.addEventListener) reduce.addEventListener("change", function () {
+          clearTimers();
+          if (reduce.matches) settle();
+          else play();
+        });
       })();
     </script>
   </body>
