@@ -6,16 +6,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Cogsworth AI builds offline, local-AI animatronic bear companions on Qualcomm Edge AI and Arduino hardware. The product is the relationship timeline."
+      content="Cogsworth AI builds offline, local-AI animatronic bear companions on Qualcomm Edge AI and Arduino hardware. One bear, built to provide companionship to all."
     />
     <meta name="theme-color" content="#0b0c0e" />
-    <meta property="og:title" content="Cogsworth AI" />
+    <meta property="og:title" content="Cogsworth AI — One bear, built to provide companionship to all" />
     <meta property="og:image" content="/og.jpg" />
     <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <title>Cogsworth AI — The relationship timeline</title>
+    <title>Cogsworth AI — One bear, built to provide companionship to all</title>
     <script type="module" crossorigin src="/assets/main-Co0Jzei0.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/styles-By_1f75w.js">
     <link rel="stylesheet" crossorigin href="/assets/styles-9jcjtvc8.css">
@@ -34,7 +34,7 @@
       .hero-seq-frames{position:relative;min-height:210px}
       .hero-seq-frame{position:absolute;inset:0;margin:auto;width:min(280px,70%);height:auto;opacity:0;transition:opacity .08s linear}
       .hero-seq-final{gap:18px 36px;flex-wrap:wrap}
-      .hero-seq-girl{width:min(240px,58vw);height:auto}
+      .hero-seq-girl{width:min(440px,78vw);height:auto}
       .hero-seq-line{font-family:var(--font-display);font-weight:600;letter-spacing:-.02em;color:var(--ink);font-size:clamp(1.7rem,3.6vw,2.8rem);line-height:1.12;margin:0;max-width:12ch}
       .hero-seq[data-phase="mission"] .hero-seq-mission,
       .hero-seq[data-phase="flash"] .hero-seq-frames,
@@ -104,7 +104,7 @@
         <div class="wrap hero-grid">
           <div>
             <p class="eyebrow">Offline companion robotics</p>
-            <h1 id="hero-title">The product is not the bear — it’s the relationship timeline.</h1>
+            <h1 id="hero-title">One bear, built to provide companionship to all.</h1>
             <p class="lede">
               Cogsworth is an offline, local-AI animatronic companion built on Qualcomm Edge AI and
               Arduino hardware. Every bear uniquely diverges through shared experience.
@@ -140,7 +140,6 @@
       <div class="wrap">
         <div class="hero-seq is-settled" data-hero-seq data-phase="settled">
           <div class="hero-seq-stage" aria-live="polite">
-            <p class="hero-seq-mission">One bear, built to provide companionship to all</p>
             <div class="hero-seq-frames" aria-hidden="true">
           <img class="hero-seq-frame" data-frame="kid" src="/silhouettes/kid.svg" alt="" width="400" height="300" />
           <img class="hero-seq-frame" data-frame="elder" src="/silhouettes/elder.svg" alt="" width="400" height="300" />
@@ -148,7 +147,7 @@
           <img class="hero-seq-frame" data-frame="patient" src="/silhouettes/patient.svg" alt="" width="400" height="300" />
             </div>
             <div class="hero-seq-final">
-              <img class="hero-seq-girl" src="/silhouettes/girl.svg" alt="A little girl holding a teddy bear up in both hands" width="400" height="300" />
+              <img class="hero-seq-girl" src="/silhouettes/girl.svg" alt="A little girl in side profile reaching up toward a teddy bear on a pedestal" width="400" height="300" />
               <p class="hero-seq-line">Finally, it’s within reach.</p>
             </div>
           </div>
@@ -1094,9 +1093,8 @@
         function play() {
           clearTimers();
           if (reduce.matches) { settle(); return; }
-          setPhase("mission");
-          var t = 1500;
-          timers.push(setTimeout(function () { setPhase("flash"); }, t));
+          setPhase("flash");
+          var t = 0;
           var beats = [
             ["kid", 450],
             ["elder", 420],
