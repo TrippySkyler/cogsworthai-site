@@ -56,6 +56,21 @@
       .product-card p{color:var(--muted);margin:0}
       .product-note{color:var(--muted);margin:16px 0 0;font-size:.95rem}
       @media (width<=980px){.products-grid{grid-template-columns:1fr}}
+
+      .founders-letter{padding:56px 0 28px}
+      .letter-card{max-width:760px;margin:0 auto;border:1px solid var(--line);border-radius:var(--radius);background:linear-gradient(180deg,#161310 0%,#121418 100%);padding:52px 56px 48px;box-shadow:var(--shadow)}
+      .letter-kicker{margin:0 0 14px;font-family:var(--font-mono);font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:var(--amber)}
+      .letter-card h2{font-family:var(--font-display);font-weight:600;letter-spacing:-.025em;font-size:clamp(2.1rem,4.4vw,3.4rem);line-height:1.05;margin:0 0 10px;color:var(--ink)}
+      .letter-sub{font-family:var(--font-display);font-style:italic;font-weight:500;color:var(--amber-soft);font-size:clamp(1.15rem,2vw,1.45rem);margin:0 0 28px;letter-spacing:-.01em}
+      .letter-rule{width:72px;height:1px;background:var(--amber);opacity:.7;margin:0 0 28px;border:0}
+      .letter-body{font-family:var(--font-display);font-weight:500;color:var(--ink-soft);font-size:clamp(1.08rem,1.5vw,1.28rem);line-height:1.65}
+      .letter-body p{margin:0 0 1.05em}
+      .letter-body p.letter-turn{color:var(--ink);font-size:1.08em}
+      .letter-sign{margin-top:8px;font-family:var(--font-display);color:var(--ink)}
+      .letter-sign p{margin:0;line-height:1.45}
+      .letter-sign .letter-role{color:var(--muted);font-style:italic;margin-top:2px}
+      .letter-sign .letter-name{color:var(--amber-soft);margin-top:2px}
+      @media (width<=720px){.founders-letter{padding:36px 0 16px}.letter-card{padding:32px 22px 30px}}
     </style>
   </head>
   <body>
@@ -612,6 +627,41 @@
               </g>
             </svg>
           </figure>
+        </div>
+      </section>
+
+
+      <section class="founders-letter" id="letter" aria-labelledby="letter-title">
+        <div class="wrap">
+          <article class="letter-card">
+            <p class="letter-kicker">Founder’s letter</p>
+            <h2 id="letter-title">Introducing Cogsworth</h2>
+            <p class="letter-sub">A new chapter in personal computing</p>
+            <hr class="letter-rule" />
+            <div class="letter-body">
+              <p>Good morning.</p>
+              <p>Every once in a while, technology changes not just what we can do, but what we believe is possible.</p>
+              <p>For decades, we’ve been teaching human beings how to interact with computers. We’ve given them keyboards, mice, touchscreens, and voice commands.</p>
+              <p>But somewhere along the way, we forgot to ask a very simple question.</p>
+              <p class="letter-turn">What if the computer learned how to interact with us?</p>
+              <p>Not through another screen. Not through another application. But through something with a presence of its own.</p>
+              <p>Something that could look toward you when you entered a room, listen when you spoke, and remember the things you shared.</p>
+              <p>That’s the idea behind Cogsworth.</p>
+              <p>We didn’t begin with a billion-dollar research facility. We began with a workbench, a handful of components, and a question that refused to go away.</p>
+              <p>Could artificial intelligence become something more personal?</p>
+              <p>Our vision is an intelligence you can own, understand, repair, and eventually operate entirely offline.</p>
+              <p>Because we believe the future of personal computing should actually be personal.</p>
+              <p>And today, we want to introduce you to that vision.</p>
+              <p class="letter-turn">Ladies and gentlemen, meet Cogsworth.</p>
+              <p>The next chapter of personal computing isn’t another screen.</p>
+              <p class="letter-turn">It’s a presence.</p>
+              <div class="letter-sign">
+                <p>Thank you.</p>
+                <p class="letter-role">Founder and owner</p>
+                <p class="letter-name">-Barrett Craig</p>
+              </div>
+            </div>
+          </article>
         </div>
       </section>
 
