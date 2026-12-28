@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="t-cook">
+  <title id="t-cook">A man cooking with Cogsworth sitting on the counter</title>
+  <defs>
+    <g id="teddy" fill="#e0a45a" stroke="#121418" stroke-width="4" stroke-linejoin="round" paint-order="stroke fill">
+      <circle cx="-17" cy="-47" r="10.5"/>
+      <circle cx="17" cy="-47" r="10.5"/>
+      <ellipse cx="-26" cy="0" rx="9" ry="16" transform="rotate(35 -26 0)"/>
+      <ellipse cx="26" cy="0" rx="9" ry="16" transform="rotate(-35 26 0)"/>
+      <ellipse cx="-13" cy="32" rx="10.5" ry="12"/>
+      <ellipse cx="13" cy="32" rx="10.5" ry="12"/>
+      <ellipse cx="0" cy="7" rx="21" ry="24"/>
+      <circle cx="0" cy="-28" r="22"/>
+      <ellipse cx="0" cy="-21" rx="9" ry="6.5" fill="#c4843a" stroke="none"/>
+      <circle cx="0" cy="-25" r="2.6" fill="#3a2412" stroke="none"/>
+      <circle cx="-8" cy="-33" r="2.4" fill="#3a2412" stroke="none"/>
+      <circle cx="8" cy="-33" r="2.4" fill="#3a2412" stroke="none"/>
+    </g>
+  </defs>
+  <line x1="36" y1="278" x2="364" y2="278" stroke="#f4efe638" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- counter and stove -->
+  <g fill="#8d9198">
+    <rect x="168" y="176" width="196" height="16" rx="4"/>
+    <rect x="176" y="190" width="180" height="84" rx="4"/>
+    <rect x="196" y="168" width="70" height="10" rx="3"/>
+    <!-- oven door -->
+    <rect x="196" y="206" width="70" height="52" rx="4" fill="#6f737a"/>
+  </g>
+  <!-- pan -->
+  <g fill="#c5c8ce">
+    <ellipse cx="228" cy="164" rx="28" ry="8"/>
+    <rect x="252" y="160" width="28" height="6" rx="3"/>
+  </g>
+
+  <!-- man profile facing right -->
+  <g fill="#f4efe6">
+    <rect x="78" y="196" width="22" height="72" rx="10"/>
+    <rect x="104" y="196" width="22" height="72" rx="10"/>
+    <path d="M74 260 h22 a8 8 0 0 1 12 8 v6 H72 a6 6 0 0 1 2 -14 z"/>
+    <path d="M102 260 h22 a8 8 0 0 1 12 8 v6 h-36 a6 6 0 0 1 2 -14 z"/>
+    <path d="M74 196
+      C68 160 76 132 98 124
+      C116 118 130 130 132 148
+      L136 200
+      L74 204 Z"/>
+    <path d="M98 126 L116 122 L118 110 L100 112 Z"/>
+    <path d="M88 100
+      C86 76 104 62 122 66
+      C136 70 142 82 140 94
+      L150 102
+      C153 106 148 110 142 110
+      L140 116
+      C136 126 122 130 110 126
+      C96 122 88 112 88 100 Z"/>
+    <!-- hair -->
+    <path d="M90 88 C92 66 128 60 140 82 C128 74 104 74 90 88 Z" fill="#d8d0c4"/>
+  </g>
+  <!-- arm holding spatula -->
+  <path d="M124 146 C150 150 176 154 198 150" fill="none" stroke="#f4efe6" stroke-width="14" stroke-linecap="round"/>
+  <circle cx="200" cy="148" r="8" fill="#f4efe6"/>
+  <!-- spatula -->
+  <path d="M204 146 L236 132" stroke="#c5c8ce" stroke-width="5" stroke-linecap="round"/>
+  <rect x="230" y="120" width="16" height="18" rx="3" fill="#c5c8ce" transform="rotate(-20 238 129)"/>
+
+  <!-- bear on counter -->
+  <use href="#teddy" transform="translate(318 128) scale(0.82)"/>
+
+  <!-- speech bubble with recipe-tip waves -->
+  <g fill="none" stroke="#e0a45a" stroke-width="3" stroke-linecap="round">
+    <path d="M286 62 C286 48 304 40 326 40 C348 40 364 50 364 64 C364 78 348 88 326 88 L312 88 L300 100 L304 86 C292 82 286 74 286 62 Z" fill="#161310"/>
+    <path d="M306 58 C314 52 322 64 330 58 C338 52 346 64 352 58"/>
+    <path d="M308 72 C316 66 324 78 332 72 C340 66 348 78 354 72"/>
+  </g>
+</svg>
