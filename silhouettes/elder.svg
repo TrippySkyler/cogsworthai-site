@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="t-elder">
+  <title id="t-elder">Elder: an elderly person seated in an armchair holding a teddy bear</title>
+  <defs>
+    <g id="teddy" fill="#e0a45a" stroke="#121418" stroke-width="4" stroke-linejoin="round" paint-order="stroke fill">
+      <circle cx="-17" cy="-47" r="10.5"/>
+      <circle cx="17" cy="-47" r="10.5"/>
+      <ellipse cx="-26" cy="0" rx="9" ry="16" transform="rotate(35 -26 0)"/>
+      <ellipse cx="26" cy="0" rx="9" ry="16" transform="rotate(-35 26 0)"/>
+      <ellipse cx="-13" cy="32" rx="10.5" ry="12"/>
+      <ellipse cx="13" cy="32" rx="10.5" ry="12"/>
+      <ellipse cx="0" cy="7" rx="21" ry="24"/>
+      <circle cx="0" cy="-28" r="22"/>
+      <ellipse cx="0" cy="-21" rx="9" ry="6.5" fill="#c4843a" stroke="none"/>
+      <circle cx="0" cy="-25" r="2.6" fill="#3a2412" stroke="none"/>
+      <circle cx="-8" cy="-33" r="2.4" fill="#3a2412" stroke="none"/>
+      <circle cx="8" cy="-33" r="2.4" fill="#3a2412" stroke="none"/>
+    </g>
+  </defs>
+  <line x1="36" y1="278" x2="364" y2="278" stroke="#f4efe638" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- armchair, side view, facing right -->
+  <g fill="#8d9198">
+    <!-- back -->
+    <path d="M78 250 L86 92 C86 70 104 58 124 62 C142 66 150 82 146 102 L132 214 L150 214 L150 250 Z"/>
+    <!-- seat -->
+    <rect x="118" y="196" width="150" height="26" rx="10"/>
+    <!-- front leg -->
+    <rect x="236" y="216" width="16" height="58" rx="5"/>
+    <!-- back leg -->
+    <rect x="96" y="244" width="16" height="30" rx="5"/>
+    <!-- armrest -->
+    <path d="M126 176 C126 164 138 158 154 158 L262 158 C276 158 284 166 284 176 C284 186 276 192 262 192 L140 192 C130 192 126 186 126 176 Z"/>
+    <rect x="250" y="188" width="14" height="22" rx="4"/>
+  </g>
+
+  <!-- elder seated, profile facing right -->
+  <g fill="#f4efe6">
+    <!-- torso -->
+    <path d="M132 176
+      C128 140 136 112 158 104
+      C176 98 190 110 192 128
+      L196 186
+      L132 190 Z"/>
+    <!-- neck -->
+    <path d="M156 108 L176 104 L178 92 L158 94 Z"/>
+    <!-- head profile -->
+    <path d="M146 78
+      C146 54 164 42 182 46
+      C196 50 202 62 200 74
+      L208 82
+      C210 86 206 90 200 90
+      L198 96
+      C196 104 186 108 176 106
+      C160 104 146 94 146 78 Z"/>
+    <!-- bun -->
+    <circle cx="146" cy="62" r="13"/>
+    <!-- thigh -->
+    <path d="M136 176 L250 172 C264 172 270 182 266 194 L140 200 C128 200 124 186 136 176 Z"/>
+    <!-- shin -->
+    <path d="M246 190 L272 190 L276 262 L250 262 Z"/>
+    <!-- shoe -->
+    <path d="M248 256 h28 a12 12 0 0 1 14 12 v6 h-42 z"/>
+    <!-- upper arm -->
+    <path d="M168 122 C184 128 196 146 206 164" fill="none" stroke="#f4efe6" stroke-width="18" stroke-linecap="round"/>
+  </g>
+
+  <use href="#teddy" transform="translate(236 150) scale(1.05) rotate(8)"/>
+
+  <!-- forearm over lap holding bear -->
+  <path d="M200 168 C214 176 236 178 252 170" fill="none" stroke="#f4efe6" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="254" cy="168" r="10" fill="#f4efe6"/>
+</svg>

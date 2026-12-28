@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="t-trucker">
+  <title id="t-trucker">Trucker: a trucker in a cap seated by a steering wheel with a teddy bear beside them</title>
+  <defs>
+    <g id="teddy" fill="#e0a45a" stroke="#121418" stroke-width="4" stroke-linejoin="round" paint-order="stroke fill">
+      <circle cx="-17" cy="-47" r="10.5"/>
+      <circle cx="17" cy="-47" r="10.5"/>
+      <ellipse cx="-26" cy="0" rx="9" ry="16" transform="rotate(35 -26 0)"/>
+      <ellipse cx="26" cy="0" rx="9" ry="16" transform="rotate(-35 26 0)"/>
+      <ellipse cx="-13" cy="32" rx="10.5" ry="12"/>
+      <ellipse cx="13" cy="32" rx="10.5" ry="12"/>
+      <ellipse cx="0" cy="7" rx="21" ry="24"/>
+      <circle cx="0" cy="-28" r="22"/>
+      <ellipse cx="0" cy="-21" rx="9" ry="6.5" fill="#c4843a" stroke="none"/>
+      <circle cx="0" cy="-25" r="2.6" fill="#3a2412" stroke="none"/>
+      <circle cx="-8" cy="-33" r="2.4" fill="#3a2412" stroke="none"/>
+      <circle cx="8" cy="-33" r="2.4" fill="#3a2412" stroke="none"/>
+    </g>
+  </defs>
+  <line x1="36" y1="278" x2="364" y2="278" stroke="#f4efe638" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- cab outline -->
+  <g fill="none" stroke="#8d9198" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M62 268 L62 78 C62 62 74 52 92 52 L300 52 C322 52 338 66 342 88 L352 150 L352 268"/>
+    <!-- windshield -->
+    <path d="M214 68 L318 68 C328 68 334 76 336 88 L344 142 L214 142 Z"/>
+    <!-- side window -->
+    <path d="M84 72 L196 72 L196 142 L84 142 Z"/>
+  </g>
+  <!-- dash -->
+  <path d="M206 150 L346 150 L346 176 L206 176 Z" fill="#6f737a"/>
+
+  <!-- seat -->
+  <g fill="#8d9198">
+    <path d="M96 250 L104 150 C104 136 116 128 130 132 L138 214 L168 214 L168 250 Z"/>
+    <rect x="112" y="206" width="78" height="20" rx="8"/>
+  </g>
+
+  <!-- driver profile facing right -->
+  <g fill="#f4efe6">
+    <path d="M118 206
+      C112 168 120 142 142 134
+      C160 128 174 140 176 158
+      L180 210
+      L118 214 Z"/>
+    <path d="M142 136 L162 132 L164 120 L144 122 Z"/>
+    <!-- head -->
+    <path d="M132 104
+      C132 82 148 70 166 74
+      C180 78 186 90 184 102
+      L192 110
+      C194 114 190 118 184 118
+      L182 124
+      C178 132 166 134 156 132
+      C142 128 132 118 132 104 Z"/>
+    <!-- cap crown -->
+    <path d="M130 92 C130 68 150 56 170 60 C184 64 190 76 188 88 L130 96 Z"/>
+    <!-- brim -->
+    <path d="M176 84 L214 90 C220 92 218 98 210 98 L174 94 Z"/>
+    <!-- thigh -->
+    <path d="M122 198 L214 194 C228 194 234 204 228 216 L126 222 C114 222 110 208 122 198 Z"/>
+    <!-- shin -->
+    <path d="M206 210 L230 210 L234 262 L210 262 Z"/>
+    <path d="M208 256 h26 a12 12 0 0 1 14 12 v4 h-40 z"/>
+    <!-- arm to wheel -->
+    <path d="M158 150 C184 156 206 166 226 176" fill="none" stroke="#f4efe6" stroke-width="16" stroke-linecap="round"/>
+  </g>
+
+  <!-- steering wheel -->
+  <g fill="none" stroke="#c5c8ce" stroke-width="6">
+    <ellipse cx="246" cy="168" rx="16" ry="28" transform="rotate(-18 246 168)"/>
+  </g>
+  <path d="M236 196 L228 214" stroke="#c5c8ce" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="244" cy="168" r="6" fill="#c5c8ce"/>
+
+  <!-- teddy on dash / beside -->
+  <use href="#teddy" transform="translate(312 118) scale(0.78)"/>
+</svg>

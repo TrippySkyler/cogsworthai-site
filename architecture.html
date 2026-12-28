@@ -19,9 +19,30 @@
     <script type="module" crossorigin src="/assets/architecture-oZDEYJig.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/styles-By_1f75w.js">
     <link rel="stylesheet" crossorigin href="/assets/styles-9jcjtvc8.css">
+    <style>
+      .poc-banner{border-bottom:1px solid var(--line);background:#161310;color:var(--amber-soft)}
+      .poc-banner-inner{display:flex;align-items:center;justify-content:center;gap:10px;padding:9px 0;text-align:center}
+      .poc-banner p{margin:0;font-family:var(--font-mono);font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;line-height:1.45}
+      .poc-dot{width:7px;height:7px;border-radius:50%;background:var(--amber);box-shadow:0 0 10px #e0a45a99;flex:none}
+      .products-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+      .product-card{border:1px solid var(--line);border-radius:var(--radius-sm);background:var(--bg-elev);padding:20px 18px 22px;min-height:210px}
+      .product-status{display:inline-flex;align-items:center;gap:8px;font-family:var(--font-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--amber);font-size:.72rem;margin:0 0 16px}
+      .product-card strong{font-family:var(--font-display);display:block;font-size:1.25rem;margin-bottom:8px;letter-spacing:-.01em}
+      .product-card p{color:var(--muted);margin:0}
+      .product-note{color:var(--muted);margin:16px 0 0;font-size:.95rem}
+      @media (width<=980px){.products-grid{grid-template-columns:1fr}}
+    </style>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="poc-banner" role="note">
+      <div class="wrap poc-banner-inner">
+        <span class="poc-dot" aria-hidden="true"></span>
+        <p>Cogsworth AI and this site are a proof of concept and currently under active development.</p>
+      </div>
+    </div>
+
 
     <header class="site-header">
       <div class="wrap header-inner">
@@ -47,7 +68,8 @@
           <a href="/#for-whom">For whom</a>
           <a href="/#hardware">Hardware</a>
           <a href="/#engineering">Engineering</a>
-          <a class="nav-cta" href="/#contact">Inquire</a>
+          <a href="/#products">Products</a>
+          <a class="nav-cta" href="/contact.html">Contact Us</a>
         </nav>
       </div>
     </header>

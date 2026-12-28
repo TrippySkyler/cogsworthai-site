@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="t-girl">
+  <title id="t-girl">A little girl holding a teddy bear up in both hands</title>
+  <defs>
+    <g id="teddy" fill="#e0a45a" stroke="#121418" stroke-width="4" stroke-linejoin="round" paint-order="stroke fill">
+      <circle cx="-17" cy="-47" r="10.5"/>
+      <circle cx="17" cy="-47" r="10.5"/>
+      <ellipse cx="-26" cy="0" rx="9" ry="16" transform="rotate(35 -26 0)"/>
+      <ellipse cx="26" cy="0" rx="9" ry="16" transform="rotate(-35 26 0)"/>
+      <ellipse cx="-13" cy="32" rx="10.5" ry="12"/>
+      <ellipse cx="13" cy="32" rx="10.5" ry="12"/>
+      <ellipse cx="0" cy="7" rx="21" ry="24"/>
+      <circle cx="0" cy="-28" r="22"/>
+      <ellipse cx="0" cy="-21" rx="9" ry="6.5" fill="#c4843a" stroke="none"/>
+      <circle cx="0" cy="-25" r="2.6" fill="#3a2412" stroke="none"/>
+      <circle cx="-8" cy="-33" r="2.4" fill="#3a2412" stroke="none"/>
+      <circle cx="8" cy="-33" r="2.4" fill="#3a2412" stroke="none"/>
+    </g>
+  </defs>
+  <g transform="translate(0 28) scale(0.92) translate(17 0)">
+  <line x1="36" y1="278" x2="364" y2="278" stroke="#f4efe638" stroke-width="2.5" stroke-linecap="round"/>
+  <g fill="#f4efe6">
+    <!-- legs -->
+    <rect x="168" y="188" width="26" height="80" rx="13"/>
+    <rect x="206" y="188" width="26" height="80" rx="13"/>
+    <!-- shoes -->
+    <path d="M168 252 h20 a10 10 0 0 1 8 10 v8 h-28 a12 12 0 0 1 0 -18 z"/>
+    <path d="M232 252 h-20 a10 10 0 0 0 -8 10 v8 h28 a12 12 0 0 0 0 -18 z"/>
+    <!-- dress: flared skirt -->
+    <path d="M172 112
+      C172 100 184 94 200 94
+      C216 94 228 100 228 112
+      L236 168
+      L258 214
+      C262 224 250 230 236 230
+      L164 230
+      C150 230 138 224 142 214
+      L164 168 Z"/>
+    <!-- neck -->
+    <rect x="189" y="84" width="22" height="18" rx="7"/>
+    <!-- head -->
+    <circle cx="200" cy="66" r="34"/>
+    <!-- pigtails -->
+    <ellipse cx="154" cy="86" rx="13" ry="18" transform="rotate(18 154 86)"/>
+    <ellipse cx="246" cy="86" rx="13" ry="18" transform="rotate(-18 246 86)"/>
+    <path d="M168 52 C176 34 224 34 232 52 C224 44 176 44 168 52 Z"/>
+  </g>
+  <!-- raised arms -->
+  <g fill="none" stroke="#f4efe6" stroke-width="16" stroke-linecap="round">
+    <path d="M172 122 C150 108 146 78 158 52"/>
+    <path d="M228 122 C250 108 254 78 242 52"/>
+  </g>
+  <use href="#teddy" transform="translate(200 46) scale(0.92)"/>
+  <!-- hands gripping the bear -->
+  <circle cx="160" cy="50" r="10" fill="#f4efe6"/>
+  <circle cx="240" cy="50" r="10" fill="#f4efe6"/>
+</g>
+</svg>
