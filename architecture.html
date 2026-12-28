@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Cogsworth Personality Architecture: frozen ROM cartridge, write-once memory, emergent attachment, earned traits, and local-only Qualcomm + Arduino hardware."
+      content="Cogsworth Personality Architecture: Frozen Core baked into the firmware, write-once memory, emergent attachment, earned traits, and local-only Qualcomm + Arduino hardware."
     />
     <meta name="theme-color" content="#0b0c0e" />
     <meta property="og:title" content="Cogsworth AI" />
@@ -117,7 +117,7 @@
           <section id="thesis">
             <h2>Relationship timeline</h2>
             <ol>
-              <li>Two bears can start from the same frozen cartridge.</li>
+              <li>Two bears can start from the same Frozen Core, baked into the firmware.</li>
               <li>Hours together and new experiences append to the log.</li>
               <li>Consistent, absent, or inconsistent attention shapes attachment.</li>
               <li>Thresholds unlock traits. Nothing is chosen from a menu.</li>
@@ -129,11 +129,10 @@
             <h2>01 · Frozen Core</h2>
             <p>
               The base model weights — Whisper STT (Small and Medium), the Qwen 3-4B Instruct LLM,
-              and Piper TTS, including character voices such as HAL and a British accent — are etched
-              into ROM on a swappable cartridge and never change.
+              and Piper TTS, including character voices such as HAL and a British accent — are permanently installed — a soul baked into the firmware — and never change.
             </p>
             <p>
-              A new base personality comes from swapping cartridges, not from software updates. What
+              The Frozen Core is permanently installed and is never cloud-updated or overwritten. What
               the bear becomes after that is written by the relationship, not by a patch.
             </p>
           </section>
@@ -240,7 +239,7 @@
               gemma2:2b), Whisper STT, Piper TTS (en_US-lessac-medium), YOLOv8n, energy-based VAD,
               Python threads and queues for mic, STT, LLM, TTS, and servos. The personality core
               specifies Whisper Small and Medium, Qwen 3-4B Instruct, and Piper character voices
-              (HAL, British accent) frozen on the cartridge. A later discussion considered distilling
+              (HAL, British accent) baked into the firmware. A later discussion considered distilling
               a 3–8B local character model for Cogsworth; the frozen-core design keeps base weights
               unchanged and puts change in the log.
             </p>
@@ -307,13 +306,13 @@
           <section id="offline">
             <h2>Offline loop</h2>
             <p>
-              Microphones and camera → wake word and ambient talk filter → Whisper → Qwen on the
-              frozen cartridge → Piper, while the same turn is appended to the write-once log.
+              Microphones and camera → wake word and ambient talk filter → Whisper → Qwen in the
+              Frozen Core baked into the firmware → Piper, while the same turn is appended to the write-once log.
               Attachment and trait state then set eye and facial servo poses. No cloud step is
               required for the companion loop.
             </p>
             <p>
-              The cartridge fixes how the bear hears, thinks, and sounds. The log, the care pattern,
+              The Frozen Core, baked into the firmware, fixes how the bear hears, thinks, and sounds. The log, the care pattern,
               and the unlocked traits fix who it becomes. The eyes show that history. The product is
               the relationship timeline.
             </p>
