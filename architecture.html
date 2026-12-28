@@ -81,10 +81,9 @@
           <h1>Cogsworth Personality Architecture</h1>
           <p class="lede">
             Interactive companion · offline edge AI. A readable summary of the two-page design
-            document. Download the original PDF if you want the source plates.
+            document.
           </p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="/cogsworth-personality-architecture.pdf">Download the PDF</a>
             <a class="btn btn-ghost" href="/">Back to Cogsworth AI</a>
           </div>
         </div>
@@ -128,8 +127,7 @@
           <section id="frozen-core">
             <h2>01 · Frozen Core</h2>
             <p>
-              The base model weights — Whisper STT (Small and Medium), the Qwen 3-4B Instruct LLM,
-              and Piper TTS, including character voices such as HAL and a British accent — are permanently installed — a soul baked into the firmware — and never change.
+              The base models — local speech recognition, an on-device language model, and local voice synthesis, including custom local character voices — are permanently installed — a soul baked into the firmware — and never change.
             </p>
             <p>
               The Frozen Core is permanently installed and is never cloud-updated or overwritten. What
@@ -228,18 +226,18 @@
               Arduino Ventuno Q — Qualcomm Dragonwing QCS8275 + STM32, Adreno 623 GPU, about 16 GB
               RAM, hostname cogsworth, running Ubuntu 24.04. Needs at least 9 V over USB-C or the
               barrel jack. Onboard eMMC is kept as the stock boot device; the 500 GB Kingston NVMe is
-              storage for /home, models, Whisper, Piper voices, and project files. An earlier
+              storage for /home, models, local voice files, and project files. An earlier
               migration request also asked for an NVMe root image with the eMMC kept as a fallback
               clone. Software directions also include Debian beta with ROS 2 and Arduino App Lab
               0.13. Product direction also includes Qualcomm RB5-class boards.
             </p>
             <h3>Local AI stack</h3>
             <p>
-              Existing bear-brain stack on the Ventuno Q: local Ollama (small models such as
-              gemma2:2b), Whisper STT, Piper TTS (en_US-lessac-medium), YOLOv8n, energy-based VAD,
-              Python threads and queues for mic, STT, LLM, TTS, and servos. The personality core
-              specifies Whisper Small and Medium, Qwen 3-4B Instruct, and Piper character voices
-              (HAL, British accent) baked into the firmware. A later discussion considered distilling
+              Existing bear-brain stack on the Ventuno Q: a local model runtime, local speech recognition,
+              local voice synthesis, on-device computer vision, energy-based voice activity detection,
+              and Python threads and queues for the microphone, speech recognition, language model, voice synthesis, and servos. The personality core
+              specifies local speech recognition, an on-device language model, and custom local character voices
+              baked into the firmware. A later discussion considered distilling
               a 3–8B local character model for Cogsworth; the frozen-core design keeps base weights
               unchanged and puts change in the log.
             </p>
@@ -264,8 +262,8 @@
               for an 8.80 × 8.80 × 3.30 mm sensor PCB (XIAO ESP32S3 Sense OV2640/OV3660 or Arducam
               IMX219 Spy/Mini). Cogley’s camera eye uses an OV5647 flex camera. The architecture also
               places an IMX577 camera in the eyeball pupil. Vision tasks named for the companion:
-              YOLO mood, gesture, and object detection. Grove Vision AI V2 was evaluated for on-board
-              YOLO, but it supports OV5647, not the IMX219.
+              On-device computer vision for mood, gesture, and object detection. Grove Vision AI V2 was evaluated for on-board
+              computer vision, but it supports OV5647, not the IMX219.
             </p>
             <h3>Actuation &amp; sensors</h3>
             <p>
@@ -306,8 +304,8 @@
           <section id="offline">
             <h2>Offline loop</h2>
             <p>
-              Microphones and camera → wake word and ambient talk filter → Whisper → Qwen in the
-              Frozen Core baked into the firmware → Piper, while the same turn is appended to the write-once log.
+              Microphones and camera → wake word and ambient talk filter → local speech recognition → on-device language model in the
+              Frozen Core baked into the firmware → local voice synthesis, while the same turn is appended to the write-once log.
               Attachment and trait state then set eye and facial servo poses. No cloud step is
               required for the companion loop.
             </p>
@@ -328,8 +326,6 @@
       <div class="wrap footer-inner">
         <p>Cogsworth Personality Architecture · Fully offline · local-only pipeline</p>
         <p>
-          <a href="/cogsworth-personality-architecture.pdf">Download PDF</a>
-          ·
           <a href="mailto:Barrett.Craig@cogsworthai.com">Barrett.Craig@cogsworthai.com</a>
         </p>
       </div>

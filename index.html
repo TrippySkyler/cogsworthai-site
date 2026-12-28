@@ -738,8 +738,8 @@
               <article class="pillar-panel" id="panel-core" data-pillar-panel role="tabpanel" aria-labelledby="tab-core">
                 <h3>Frozen Core — baked into the firmware</h3>
                 <p>
-                  The base model weights — Whisper STT (Small and Medium), the Qwen 3-4B Instruct LLM,
-                  and Piper TTS, including character voices such as HAL and a British accent — are
+                  The base models — local speech recognition, an on-device language model, and local voice
+                  synthesis, including custom local character voices — are
                   permanently installed — a soul baked into the firmware — and never change.
                 </p>
                 <p>
@@ -747,10 +747,10 @@
                   What the bear becomes after that is written by the relationship, not by a patch.
                 </p>
                 <ul class="spec-pills">
-                  <li>Whisper Small / Medium</li>
-                  <li>Qwen 3-4B Instruct</li>
-                  <li>Piper TTS</li>
-                  <li>HAL · British accent</li>
+                  <li>Local speech recognition</li>
+                  <li>On-device language model</li>
+                  <li>Local voice synthesis</li>
+                  <li>Custom local character voices</li>
                   <li>Never cloud-updated</li>
                 </ul>
               </article>
@@ -956,7 +956,7 @@
                 </tr>
                 <tr>
                   <th>Storage</th>
-                  <td>Onboard eMMC is kept as the stock boot device. The 500 GB Kingston NVMe is storage for /home, models, Whisper, Piper voices, and project files. An earlier migration request also asked for an NVMe root image with the eMMC kept as a fallback clone.</td>
+                  <td>Onboard eMMC is kept as the stock boot device. The 500 GB Kingston NVMe is storage for /home, models, local voice files, and project files. An earlier migration request also asked for an NVMe root image with the eMMC kept as a fallback clone.</td>
                 </tr>
                 <tr>
                   <th>Software direction</th>
@@ -980,11 +980,11 @@
               <tbody>
                 <tr>
                   <th>Personality core</th>
-                  <td>Whisper Small and Medium, Qwen 3-4B Instruct, and Piper character voices (HAL, British accent) baked into the firmware.</td>
+                  <td>Local speech recognition, an on-device language model, and custom local character voices baked into the firmware.</td>
                 </tr>
                 <tr>
                   <th>Existing bear-brain stack</th>
-                  <td>On the Ventuno Q: local Ollama (small models such as gemma2:2b), Whisper STT, Piper TTS (en_US-lessac-medium), YOLOv8n, energy-based VAD, Python threads and queues for mic, STT, LLM, TTS, and servos.</td>
+                  <td>On the Ventuno Q: a local model runtime, local speech recognition, local voice synthesis, on-device computer vision, energy-based voice activity detection, and Python threads and queues for the microphone, speech recognition, language model, voice synthesis, and servos.</td>
                 </tr>
                 <tr>
                   <th>Change lives in the log</th>
@@ -992,13 +992,13 @@
                 </tr>
                 <tr>
                   <th>Companion loop</th>
-                  <td>Whisper STT → Qwen LLM → Piper TTS. No cloud step is required.</td>
+                  <td>Local speech recognition → on-device language model → local voice synthesis. No cloud step is required.</td>
                 </tr>
               </tbody>
             </table>
             <p class="offline-loop">
-              Microphones and camera → wake word and ambient talk filter → Whisper → Qwen in the Frozen Core
-              baked into the firmware → Piper, while the same turn is appended to the write-once log.
+              Microphones and camera → wake word and ambient talk filter → local speech recognition → on-device language model in the Frozen Core
+              baked into the firmware → local voice synthesis, while the same turn is appended to the write-once log.
               Attachment and trait state then set eye and facial servo poses. Fully offline. Nothing
               in this loop leaves the bear.
             </p>
@@ -1037,7 +1037,7 @@
           </article>
 
           <article class="layer-panel" id="layer-vision" data-layer-panel role="tabpanel" hidden>
-            <h3>IMX219, eyeball cameras, and local YOLO</h3>
+            <h3>IMX219, eyeball cameras, and on-device computer vision</h3>
             <table class="spec-table">
               <tbody>
                 <tr>
@@ -1058,7 +1058,7 @@
                 </tr>
                 <tr>
                   <th>Vision tasks</th>
-                  <td>YOLO mood, gesture, and object detection. Grove Vision AI V2 was evaluated for on-board YOLO, but it supports OV5647, not the IMX219.</td>
+                  <td>On-device computer vision for mood, gesture, and object detection. Grove Vision AI V2 was evaluated for on-board computer vision, but it supports OV5647, not the IMX219.</td>
                 </tr>
               </tbody>
             </table>
@@ -1175,7 +1175,7 @@
             <article class="product-card">
               <p class="product-status">Coming Soon</p>
               <strong>Frozen Core Firmware Module</strong>
-              <p>Permanently installed personality core — a soul baked into the firmware — with Whisper speech-to-text, Qwen language model, and Piper character voices. Never cloud-updated or overwritten. Upcoming, in development, and not available for purchase yet.</p>
+              <p>Permanently installed personality core — a soul baked into the firmware — with local speech recognition, an on-device language model, and custom local character voices. Never cloud-updated or overwritten. Upcoming, in development, and not available for purchase yet.</p>
             </article>
             <article class="product-card">
               <p class="product-status">Coming Soon</p>
@@ -1215,12 +1215,6 @@
                   <a href="/architecture.html">
                     Personality Architecture summary
                     <span>Read on this site</span>
-                  </a>
-                </li>
-                <li>
-                  <a href="/cogsworth-personality-architecture.pdf">
-                    Download the 2-page design document
-                    <span>PDF</span>
                   </a>
                 </li>
               </ul>
