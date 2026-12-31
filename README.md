@@ -4,8 +4,8 @@ Static site for [cogsworthai.com](https://cogsworthai.com), served by GitHub Pag
 
 Built from the Cogsworth AI site source (Vite, vanilla HTML/CSS/JS). The built output is committed here, so GitHub Pages needs no build step.
 
-Binary assets (images, the personality-architecture PDF, and fonts) are also stored base64-encoded under `.b64/`. The workflow `.github/workflows/restore-binary-assets.yml` decodes them into place if they are missing or differ, and commits the restored files.
+Binary assets (images and fonts) are also stored base64-encoded under `.b64/`. The workflow `.github/workflows/restore-binary-assets.yml` decodes them into place if they are missing or differ, and commits the restored files.
 
-Pages: `/` (home), `/architecture.html`, `/cogsworth-personality-architecture.pdf`.
+Pages: `/` (home), `/architecture.html`.
 
 Contact: Barrett.Craig@cogsworthai.com
